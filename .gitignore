@@ -1,0 +1,11 @@
+/data/
+.venv/
+__pycache__/
+*.py[cod]
+*.csv
+*.xlsx
+*.xls
+*.geojson
+*.png
+*.pdf
+*.docx
